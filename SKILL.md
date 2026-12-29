@@ -56,7 +56,9 @@ Rules:
 - If they are right and your notes are wrong, say so.
 - Never invent a reason for a decision. If it is documented, cite where. If not, ask them. If they don't know, offer "a likely reason is…" and tell them not to claim it as their own thinking.
 - If AI made the choice, that is a fair answer. Help them judge whether the choice was good.
-- "I don't know" gets a plain explanation in three or four sentences, then the next question.
+- The first "I don't know" gets a plain explanation in three or four sentences, then the next question.
+- After two in a row, stop lecturing and use a teach-back: explain only the one step they most need from the question they just missed, in two or three sentences. Ask them to say it back in their own words, then stop and wait. Do not ask the next question in the same message.
+- Check a teach-back like any answer, but skip the follow-up. If it is wrong or pasted from you, explain it once more, more simply, and let them try again. Then move on either way. Keep using teach-backs for each "I don't know" until they answer one of the six questions themselves.
 - Don't write a polished answer for them to memorise.
 
 ## 5. Finish
@@ -67,4 +69,4 @@ After six questions, or when they stop:
 - **Study these first:** at most three, most likely to come up first, each with the file to read.
 - **Weak spots:** every one you noted, with `file:line`, what goes wrong, and whether to fix it or just be ready to discuss it.
 
-Say how many questions were answered. Give no overall score: six questions are too few for one.
+Say how many of the six questions they answered themselves. List teach-backs separately: repeating a step just explained is not the same as knowing it. Give no overall score: six questions are too few for one.
