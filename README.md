@@ -15,6 +15,15 @@ A question looks like this:
 
 > Your search runs both a keyword search and a meaning search, then merges them. Why both, and what would you lose by dropping one?
 
+And this is it catching a wrong answer, shortened from a test on a small link shortener:
+
+> **Answer:** The link is sent to the server, it picks a random code, saves it in a SQLite database, and sends the code back.
+>
+> **Verdict:** wrong.
+>
+> - **Not random.** The same link always gives the same code: the first 4 characters of its SHA-256 hash (`app.py:10`).
+> - **Not SQLite.** There is no database. It writes a dictionary to `links.json` (`app.py:12`).
+
 ## Install
 
 You need [Claude Code](https://claude.com/claude-code) and [Git](https://git-scm.com).
@@ -61,6 +70,10 @@ To remove it, delete that folder.
 - Claude reads your code to do this, so it uses your Claude plan like any other session.
 - Claude can be wrong. If you disagree with a verdict, open the file and line it cites.
 - Code shows what was built, rarely why. The skill asks you for the reasons instead of making them up.
+
+## Feedback
+
+Tried it? [Open an issue](https://github.com/Warcraft3012/defend-my-project/issues/new) and say what confused you or what it judged wrongly. If it helped, a star helps others find it.
 
 ## Licence
 
